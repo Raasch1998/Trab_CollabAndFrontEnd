@@ -1,0 +1,352 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", Times, serif;
+    background-color: #fdfdfd;
+    color: #333;
+}
+
+.site-header {
+     display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 10px 20px; 
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.brand-logo {
+    text-align: center;
+    font-weight: normal;
+    font-size: 1.5em;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.site-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hero-section {
+    background-color: #4a4a4a;
+    color: white;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-large {
+    min-height: 400px;
+}
+
+.hero-content h2 {
+    font-size: 2em;
+    font-weight: normal;
+    margin: 0 0 10px 0;
+}
+
+.hero-content p {
+    font-size: 1em;
+    margin: 0;
+}
+
+.products-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.products-title {
+    font-size: 1.8em;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #8c8c8c;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 20px;
+    color: white;
+    font-size: 1em;
+}
+
+.product-card p {
+    margin: 0;
+    text-decoration: underline;
+}
+
+.site-footer {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.footer-links-container {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.footer-column {
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.footer-bottom {
+    padding-top: 40px;
+}
+
+.collection{
+    text-decoration: none;
+}
+.underline{
+    text-decoration: underline;
+}
+
+.detailed-footer {
+    max-width: 1400px; 
+    margin: 40px auto; 
+    border: 10px solid #555; /
+    padding: 20px;
+    background-color: #fff; 
+}
+
+
+.footer-top-links {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e0e0e0; 
+}
+
+.footer-link-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 20px;
+    font-size: 0.9em;
+}
+
+.footer-link-item.separator {
+    border-left: 1px solid #e0e0e0;
+    border-right: 1px solid #e0e0e0;
+}
+
+.link-label {
+    font-weight: bold;
+    color: #000;
+}
+
+.link-description {
+    color: #666;
+}
+
+.arrow {
+    font-weight: bold;
+    color: #999;
+}
+
+.footer-main-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    flex-wrap: wrap; 
+}
+
+.footer-input-section {
+    flex: 1;
+    min-width: 300px; 
+    margin-right: 20px; 
+}
+
+.input-label {
+    font-weight: normal;
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    display: flex;
+}
+
+.user-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 0.9em;
+    outline: none;
+}
+
+.input-button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+.footer-categories {
+    display: flex;
+    gap: 40px;
+    flex: 2; 
+    min-width: 600px; 
+    justify-content: flex-end; 
+}
+
+.category-column h4 {
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.category-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-column ul li {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.footer-bottom-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0; /* eu confesso já não saber mais o que estou fazendo, mas espero que funcione */
+    font-size: 0.9em;
+}
+
+.footer-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #666;
+}
+
+/* configurar o botão switch - obrigado IA*/
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 34px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 12px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+input:checked + .slider {
+    background-color: #2196F3; 
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+    -webkit-transform: translateX(14px);
+    -ms-transform: translateX(14px);
+    transform: translateX(14px);
+}
+
+.slider.round {
+    border-radius: 20px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+
+.footer-social-links span {
+    margin-right: 15px;
+    color: #666;
+}
+.footer-social-links span:first-child {
+    font-weight: bold;
+    color: #000;
+}
+
+.footer-brand-logo {
+    font-weight: normal;
+    font-size: 1.5em;
+    letter-spacing: 2px;
+    margin: 0;
+    color: #000;
+}
+
+.footer-language-switch {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #666;
+}
+
+.footer-language-switch span:first-child {
+    font-weight: bold;
+    color: #000;
+}
+
+.hbgmeno{
+    align-items: start;
+    padding-left: 30px;
+}
+
+.search{
+    align-items: end;
+    padding-right: 30px;
+}
